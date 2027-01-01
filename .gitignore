@@ -1,0 +1,16 @@
+node_modules/
+out/
+staging/
+.render-temp/
+dist/
+cache/
+.env
+.env.*
+!.env.example
+*.zip
+*.h264
+*.raw
+*.log
+*.mp4
+.DS_Store
+Thumbs.db

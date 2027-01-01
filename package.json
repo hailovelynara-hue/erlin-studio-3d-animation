@@ -1,0 +1,23 @@
+{
+  "name": "erlin-studio-3d-animation-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "remotion studio rumah/index.jsx",
+    "render": "remotion render rumah/index.jsx --gl=angle --concurrency=1 --codec=h264 --audio-bitrate=192k",
+    "batch": "node rumah/render.cjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.552",
+    "@remotion/cli": "4.0.552",
+    "@remotion/renderer": "4.0.552",
+    "esbuild": "0.28.1",
+    "playwright": "1.62.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "remotion": "4.0.552",
+    "three": "0.180.0"
+  },
+  "description": "Public Episode 1 animation workflow showcase using Three.js and Remotion"
+}
